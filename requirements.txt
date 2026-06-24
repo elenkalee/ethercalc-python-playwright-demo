@@ -1,0 +1,7 @@
+pytest==8.4.1
+pytest-playwright==0.7.0
+playwright==1.52.0
+requests==2.32.4
+allure-pytest==2.14.3
+ruff
+pre-commit
